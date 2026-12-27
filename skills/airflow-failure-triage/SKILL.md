@@ -1,6 +1,6 @@
 ---
 name: airflow-failure-triage
-description: Triage a failed or stuck Airflow DAG run from task logs, states, and scheduler evidence: classify the failure, find the first real error, and choose retry, clear, or fix. Use during incidents. Use when a DAG run fails, stalls, or misses its SLA.
+description: "Triage a failed or stuck Airflow DAG run from task logs, states, and scheduler evidence: classify the failure, find the first real error, and choose retry, clear, or fix. Use during incidents. Use when a DAG run fails, stalls, or misses its SLA."
 category: airflow
 version: 1.0.0
 license: MIT

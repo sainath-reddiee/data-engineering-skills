@@ -1,6 +1,6 @@
 ---
 name: airflow-dbt-orchestration
-description: Orchestrate dbt from Airflow properly: Cosmos vs BashOperator, manifest-based task graphs, selection syntax, freshness, and failure handling. Use when wiring dbt builds into a scheduled DAG.
+description: "Orchestrate dbt from Airflow properly: Cosmos vs BashOperator, manifest-based task graphs, selection syntax, freshness, and failure handling. Use when wiring dbt builds into a scheduled DAG."
 category: airflow
 version: 1.0.0
 license: MIT

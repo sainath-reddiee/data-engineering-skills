@@ -1,6 +1,6 @@
 ---
 name: airflow-sensors-dependencies
-description: Wait for files, partitions, and upstream DAGs without burning worker slots: poke vs reschedule vs deferrable sensors, ExternalTaskSensor pitfalls, and dataset scheduling. Use for dependency waits. Use when a task must wait on data or an upstream DAG.
+description: "Wait for files, partitions, and upstream DAGs without burning worker slots: poke vs reschedule vs deferrable sensors, ExternalTaskSensor pitfalls, and dataset scheduling. Use for dependency waits. Use when a task must wait on data or an upstream DAG."
 category: airflow
 version: 1.0.0
 license: MIT

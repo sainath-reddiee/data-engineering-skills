@@ -1,6 +1,6 @@
 ---
 name: airflow-connections-hygiene
-description: Manage Airflow connections, variables, and secrets safely: secret backends, environment-based connections, least-privilege roles, and rotation. Use when credentials live in the UI, code, or logs.
+description: "Manage Airflow connections, variables, and secrets safely: secret backends, environment-based connections, least-privilege roles, and rotation. Use when credentials live in the UI, code, or logs."
 category: airflow
 version: 1.0.0
 license: MIT

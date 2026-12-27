@@ -1,6 +1,6 @@
 ---
 name: airflow-backfill-replay
-description: Plan and run a safe Airflow backfill: scope intervals, prove idempotency, control concurrency, dry-run, and verify parity. Use after outages, logic fixes, or historical loads. Use when replaying historical intervals after a fix or outage.
+description: "Plan and run a safe Airflow backfill: scope intervals, prove idempotency, control concurrency, dry-run, and verify parity. Use after outages, logic fixes, or historical loads. Use when replaying historical intervals after a fix or outage."
 category: airflow
 version: 1.0.0
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: airflow-dag-validation-review
-description: Validate and review Airflow DAGs before merge: import errors, parse-time rules, idempotency, schedule sanity, and CI checks. Use as a PR checklist for DAG changes. Use when reviewing a DAG pull request before merge.
+description: "Validate and review Airflow DAGs before merge: import errors, parse-time rules, idempotency, schedule sanity, and CI checks. Use as a PR checklist for DAG changes. Use when reviewing a DAG pull request before merge."
 category: airflow
 version: 1.0.0
 license: MIT

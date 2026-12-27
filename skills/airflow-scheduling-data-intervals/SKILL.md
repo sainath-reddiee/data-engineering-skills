@@ -1,6 +1,6 @@
 ---
 name: airflow-scheduling-data-intervals
-description: Get Airflow schedules right: cron vs timetable, data intervals, logical date, catchup, timezones, and DST. Use when runs fire at unexpected times or process the wrong window of data.
+description: "Get Airflow schedules right: cron vs timetable, data intervals, logical date, catchup, timezones, and DST. Use when runs fire at unexpected times or process the wrong window of data."
 category: airflow
 version: 1.0.0
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: airflow-dag-design
-description: Design a production Airflow DAG from a pipeline brief: task boundaries, idempotency, schedule, retries, pools, and TaskFlow structure. Use when creating or restructuring a DAG file.
+description: "Design a production Airflow DAG from a pipeline brief: task boundaries, idempotency, schedule, retries, pools, and TaskFlow structure. Use when creating or restructuring a DAG file."
 category: airflow
 version: 1.0.0
 license: MIT
