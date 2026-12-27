@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (if testing the skills CLI locally)
+node_modules/
+
+# Local agent installs / scratch — never commit copies of skills or secrets
+.claude/
+.agents/
+.env
+.env.*
+!.env.example
+*.log
+tmp/
