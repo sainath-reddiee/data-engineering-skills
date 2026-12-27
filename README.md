@@ -24,9 +24,9 @@ cp -r skills/* .claude/skills/
 
 Each skill is a single `skills/<name>/SKILL.md` file — no dependencies, no scripts to run, nothing phones home. Read it before you use it; that is the point of the format.
 
-### Also format-compatible: `npx skills add` (untested until tested)
+### Install with `npx skills add` (tested 2026-12-27)
 
-The layout (`skills/<name>/SKILL.md`, `name` + `description` frontmatter) follows the Agent Skills format, so the skills.sh CLI should be able to install from this repo:
+The layout (`skills/<name>/SKILL.md`, `name` + `description` frontmatter) follows the Agent Skills format, and the skills.sh CLI installs from this repo:
 
 ```bash
 npx skills add sainath-reddiee/data-engineering-skills --skill <name>
@@ -34,7 +34,7 @@ npx skills add sainath-reddiee/data-engineering-skills --skill <name>
 npx skills add sainath-reddiee/data-engineering-skills --skill snowflake-cost-audit
 ```
 
-Honest label: this install path is **format-compatible but untested until it has been tested** against the published repo. If it fails for you, use the copy-paste path above and please open an issue with the error. No install counts, stars or usage numbers are claimed anywhere in this README — the only number here is the 60 skills in the repo, which you can count.
+Tested 2026-12-27 against the published repo: `--list` shows all 60 skills and `--skill snowflake-cost-audit` installs cleanly. If it fails for you, use the copy-paste path above and please open an issue with the error. No install counts, stars or usage numbers are claimed anywhere in this README — the only number here is the 60 skills in the repo, which you can count.
 
 ## Catalog — 60 skills in 12 categories
 
